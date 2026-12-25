@@ -1,0 +1,3 @@
+sampler,mean,right_mode_fraction,sign_crossings,proposal_evaluations
+RWM,-2.3614661615555224,0.2049,5,12000
+Parallel tempering,-0.14961233928823636,0.4849,1943,48000
